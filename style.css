@@ -1,0 +1,64 @@
+body{
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+.container{
+    width: 90%;
+    max-width: 500px;
+    margin: 50px auto;
+    background: #1e293b;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+input{
+    width:40%;
+    padding:10px;
+    margin:10px;
+    border-radius:5px;
+    border:none;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    background:#22c55e;
+    color:white;
+    cursor:pointer;
+}
+button:hover{
+    background:#16a34a;
+}
+.summary{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #334155;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+li.income{
+    border-right: 4px solid #22c55e;
+}
+li.expense{
+    border-right: 4px solid #ef4444;
+}
+.delete-btn{
+    background: transparent;
+    border: none;
+    color: #f87171;
+    border-radius: 5px;
+    cursor: pointer;
+}
